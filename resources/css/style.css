@@ -3,3 +3,22 @@ body{
     text-align: center;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
+.discover{
+    color: white;
+    font-size: 40px;
+}
+.download {
+    color: aquamarine;    
+    font-size: 16px;
+}
+.guide {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 300;
+    font-size: 42px;
+    color: white;
+}
+.excursion {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+    color: gray;
+}
